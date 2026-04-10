@@ -1,1 +1,1 @@
-curl -sSL https://raw.githubusercontent.com/username/repo/main/setup-monitor.sh | bash
+curl -sSL https://raw.githubusercontent.com/ifqygazhar/vps-monitor/refs/heads/main/monitor.sh | bash
